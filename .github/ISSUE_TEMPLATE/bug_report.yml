@@ -1,0 +1,107 @@
+name: Bug report
+description: Report something that is not working
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. If you have not checked yet, the [FAQ](https://github.com/behzadea12/paqet-client/blob/main/docs/FAQ.md) may already help.
+
+        **Never paste server links, subscription URLs, UUIDs or passwords.**
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Paqet version
+      placeholder: v0.12.4
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and system version
+      placeholder: Samsung Galaxy A54, Android 14 / Windows 11 24H2
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Connection
+        - Some apps or sites do not load
+        - Importing servers or subscriptions
+        - Delay test
+        - Routing or DNS
+        - Per-app proxy or split tunneling
+        - Tools
+        - Core manager
+        - Interface or translation
+        - Installation or update
+        - Crash
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you were doing when it happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Paqet
+        2. Connect to a VLESS server
+        3. Open the browser
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: protocol
+    attributes:
+      label: Protocol
+      options:
+        - VLESS
+        - VMess
+        - Trojan
+        - Shadowsocks / ShadowsocksR
+        - Hysteria / Hysteria2
+        - TUIC
+        - AnyTLS
+        - WireGuard / AmneziaWG
+        - WARP / MASQUE
+        - OpenVPN / OpenConnect / IKEv2 / SSTP
+        - DNS tunnel
+        - Tor / Snowflake
+        - Other
+        - Not applicable
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network
+      options:
+        - Mobile data
+        - Wi-Fi
+        - Wired
+        - Other
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Optional. Remove server addresses and credentials before sharing.

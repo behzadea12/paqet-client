@@ -1,0 +1,27 @@
+Paqet Client License
+
+Copyright (c) 2026 Paqet. All rights reserved.
+
+Paqet Client is proprietary software. Its source code is not published
+and is not licensed under this document.
+
+1. Use
+   You may download and use the official builds of Paqet Client free of
+   charge, from https://github.com/behzadea12/paqet-client/releases
+
+2. Restrictions
+   Unless the copyright holder gives written permission, you may not:
+   - modify, decompile, disassemble or reverse engineer Paqet Client,
+     except where applicable law expressly allows it;
+   - redistribute, sell, sublicense or rebrand Paqet Client;
+   - remove or alter any copyright or trademark notice.
+
+3. Third-party components
+   Paqet Client includes third-party components that are licensed under
+   their own terms, listed in licenses/README.md. Nothing in this license
+   limits the rights granted by those licenses.
+
+4. No warranty
+   Paqet Client is provided "as is", without warranty of any kind, express
+   or implied. To the extent permitted by law, the copyright holder is not
+   liable for any damages arising from the use of this software.
