@@ -41,25 +41,26 @@
 - **۷ زبان** — فارسی، انگلیسی، چینی، روسی، عربی، ترکی و اسپانیایی؛ فارسی
   و عربی هم راست‌به‌چپ نشون داده می‌شن
 
-<!--
-Screenshots go here. Add the images to docs/screenshots/ and remove this comment wrapper.
-
 ## تصاویر برنامه
 
-<div align="center">
+### اندروید
 
-<img src="docs/screenshots/connect.png" width="24%" alt="Paqet Connect screen" />
-<img src="docs/screenshots/servers.png" width="24%" alt="Paqet Servers screen" />
-<img src="docs/screenshots/tools.png" width="24%" alt="Paqet Tools screen" />
-<img src="docs/screenshots/settings.png" width="24%" alt="Paqet Settings screen" />
+<table dir="rtl" width="100%">
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="docs/screenshots/fa/mobile-connect.png"><img width="100%" src="docs/screenshots/fa/mobile-connect.png" alt="وصل شدن به سرور"></a><br><b>اتصال</b></td>
+    <td align="center" valign="top" width="25%"><a href="docs/screenshots/fa/mobile-servers.png"><img width="100%" src="docs/screenshots/fa/mobile-servers.png" alt="لیست سرورها و تست تأخیر"></a><br><b>سرورها</b></td>
+    <td align="center" valign="top" width="25%"><a href="docs/screenshots/fa/mobile-tools.png"><img width="100%" src="docs/screenshots/fa/mobile-tools.png" alt="تست سرعت اینترنت"></a><br><b>ابزارها</b></td>
+    <td align="center" valign="top" width="25%"><a href="docs/screenshots/fa/mobile-settings.png"><img width="100%" src="docs/screenshots/fa/mobile-settings.png" alt="تنظیمات برنامه"></a><br><b>تنظیمات</b></td>
+  </tr>
+</table>
 
-<br/>
+### ویندوز
 
-<img src="docs/screenshots/windows.png" width="90%" alt="Paqet on Windows" />
+<p align="center"><a href="docs/screenshots/fa/windows-connect.png"><img src="docs/screenshots/fa/windows-connect.png" width="100%" alt="وصل شدن به سرور توی ویندوز"></a><br><b>اتصال</b></p>
 
-</div>
+<p align="center"><a href="docs/screenshots/fa/windows-servers.png"><img src="docs/screenshots/fa/windows-servers.png" width="100%" alt="لیست سرورها توی ویندوز"></a><br><b>سرورها</b></p>
 
--->
+سرورهایی که توی عکس‌ها می‌بینی فقط نمونه‌ان. روی هر عکس بزنی، نسخه‌ی بزرگش باز می‌شه.
 
 ## معرفی
 

@@ -40,25 +40,26 @@
 - **7 languages** — Persian, English, Chinese, Russian, Arabic, Turkish
   and Spanish, with right-to-left layout where it belongs
 
-<!--
-Screenshots go here. Add the images to docs/screenshots/ and remove this comment wrapper.
-
 ## Screenshots
 
-<div align="center">
+### Android
 
-<img src="docs/screenshots/connect.png" width="24%" alt="Paqet Connect screen" />
-<img src="docs/screenshots/servers.png" width="24%" alt="Paqet Servers screen" />
-<img src="docs/screenshots/tools.png" width="24%" alt="Paqet Tools screen" />
-<img src="docs/screenshots/settings.png" width="24%" alt="Paqet Settings screen" />
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="docs/screenshots/en/mobile-connect.png"><img width="100%" src="docs/screenshots/en/mobile-connect.png" alt="Paqet Connect screen on Android"></a><br><b>Connect</b></td>
+    <td align="center" valign="top" width="25%"><a href="docs/screenshots/en/mobile-servers.png"><img width="100%" src="docs/screenshots/en/mobile-servers.png" alt="Paqet server list on Android"></a><br><b>Servers</b></td>
+    <td align="center" valign="top" width="25%"><a href="docs/screenshots/en/mobile-tools.png"><img width="100%" src="docs/screenshots/en/mobile-tools.png" alt="Paqet speed test tools on Android"></a><br><b>Tools</b></td>
+    <td align="center" valign="top" width="25%"><a href="docs/screenshots/en/mobile-settings.png"><img width="100%" src="docs/screenshots/en/mobile-settings.png" alt="Paqet settings on Android"></a><br><b>Settings</b></td>
+  </tr>
+</table>
 
-<br/>
+### Windows
 
-<img src="docs/screenshots/windows.png" width="90%" alt="Paqet on Windows" />
+<p align="center"><a href="docs/screenshots/en/windows-connect.png"><img src="docs/screenshots/en/windows-connect.png" width="100%" alt="Paqet Connect screen on Windows"></a><br><b>Connect</b></p>
 
-</div>
+<p align="center"><a href="docs/screenshots/en/windows-servers.png"><img src="docs/screenshots/en/windows-servers.png" width="100%" alt="Paqet server list on Windows"></a><br><b>Servers</b></p>
 
--->
+The servers shown are examples. Click any screenshot to open the full-size image.
 
 ## Overview
 
